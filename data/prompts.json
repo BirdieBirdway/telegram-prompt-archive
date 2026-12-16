@@ -537,6 +537,104 @@
           "text": "Información técnica adicional\nForge version: f2.0.1v1.10.1-previous-669-gdfdcbab6\n\nNota sobre los metadatos TI\nEl campo TI recibido repite Stable_Yogis_Anatomy_Positives_V1 dos veces. El prompt negativo incluye Stable_Yogis_Anatomy_Negatives_V1-neg. Se han conservado ambos datos tal como fueron proporcionados."
         }
       ]
+    },
+    {
+      "id": "006",
+      "collection": "COLLECTION 2026",
+      "title": "Takagi IL (Felipe Godoy Style) - 22 Mar, 2026",
+      "description": "Colección de imágenes y prompts utilizando las interfaces Forge Neo y Forge en Windows 11.",
+      "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/7c07c2b1-4e0d-4fad-a52b-9a2e399bb882/original=true/00016-2291490105.jpeg",
+      "categories": [
+        "ILLUSTRIOUS XL",
+        "ANIME",
+        "CHARACTER ART"
+      ],
+      "model": "Checkpoint: WAI-illustrious-NSFW-SDXL",
+      "date": "2026-03-22",
+      "author": "H.E.L.L ∣ AI ART",
+      "footer": "PROMPT ARCHIVE",
+      "sections": [
+        {
+          "title": "PROMPT POSITIVO",
+          "type": "prompt",
+          "enabled": true,
+          "text": "(Enchanting Eyes:0.75), detailed, feet style, masterpiece, best quality, absurdres, , godoyg, takagi-san, school uniform, brown hair, brown eyes, long hair, 1girl, barefoot, standing back straight, front view, full body, subject focus"
+        },
+        {
+          "title": "PROMPT NEGATIVO",
+          "type": "prompt",
+          "enabled": true,
+          "text": "low quality, worst quality, bad anatomy, bad hands, error, missing fingers, extra digit, fat, too many fingers"
+        },
+        {
+          "title": "PARÁMETROS DE GENERACIÓN",
+          "type": "parameters",
+          "enabled": true,
+          "items": [
+            {
+              "label": "Sampler",
+              "value": "Euler a"
+            },
+            {
+              "label": "Schedule type",
+              "value": "Karras"
+            },
+            {
+              "label": "Steps",
+              "value": "30"
+            },
+            {
+              "label": "CFG",
+              "value": "5"
+            },
+            {
+              "label": "Seed",
+              "value": "2291490105"
+            },
+            {
+              "label": "Resolución",
+              "value": "720 × 1280 px"
+            }
+          ]
+        },
+        {
+          "title": "MODELO Y RECURSOS",
+          "type": "resources",
+          "enabled": true,
+          "items": [
+            {
+              "label": "Checkpoint",
+              "value": "WAI-illustrious-NSFW-SDXL"
+            },
+            {
+              "label": "Model hash",
+              "value": "a5f58eb1c3"
+            },
+            {
+              "label": "VAE",
+              "value": "No indicado"
+            },
+            {
+              "label": "LoRA 1",
+              "value": "Felipe_godoy_GodoyG_style_Illustrious — 1.0"
+            },
+            {
+              "label": "LoRA 2",
+              "value": "Body Type Slider - Illustrious — 1.0"
+            },
+            {
+              "label": "Embeddings",
+              "value": "No indicado"
+            }
+          ]
+        },
+        {
+          "title": "NOTAS ADICIONALES",
+          "type": "text",
+          "enabled": true,
+          "text": "Información técnica adicional\nForge version: f2.0.1v1.10.1-previous-669-gdfdcbab6"
+        }
+      ]
     }
   ]
 }
