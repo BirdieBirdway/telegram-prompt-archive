@@ -887,6 +887,104 @@
           "text": "Extensión ADetailer\nModelo: face_yolov8n.pt\nConfidence: 0.3\nDilate / Erode: 4\nMask blur: 4\nDenoising strength: 0.4\nInpaint only masked: True\nInpaint padding: 32\nADetailer version: 26.2.0\n\nConfiguración SADA\nSADA_v4: True\nSADA_preset: SDXL (Balanced)\nSADA_skip: 0.2\nSADA_range: 15-45\nSADA_threshold: 0.02\n\nInformación técnica adicional\nForge version: f2.0.1v1.10.1-previous-669-gdfdcbab6\nDiffusion in Low Bits: Automatic (fp16 LoRA)"
         }
       ]
+    },
+    {
+      "id": "009",
+      "collection": "COLLECTION 2026",
+      "title": "Alisa Mikhailovna IL - 09 Apr, 2026",
+      "description": "Colección de imágenes y prompts utilizando las interfaces Forge Neo y Forge en Windows 11.",
+      "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/bef9f9a4-8e11-4b43-99d1-0e62b27f211d/original=true/00011-3424907094.jpeg",
+      "categories": [
+        "ILLUSTRIOUS XL",
+        "ANIME",
+        "CHARACTER ART"
+      ],
+      "model": "Checkpoint: WAI-illustrious-NSFW-SDXL",
+      "date": "2026-04-09",
+      "author": "H.E.L.L ∣ AI ART",
+      "footer": "PROMPT ARCHIVE",
+      "sections": [
+        {
+          "title": "PROMPT POSITIVO",
+          "type": "prompt",
+          "enabled": true,
+          "text": "photo background, film grain, masterpiece, best quality, amazing quality, 1girl, eye focus, looking at viewer, cafe, sitting, front table, blurry background, depth of field, impressionism, window, rain out  alisa mikhailovna kujou, hair ribbon, school uniform, white shirt, jacket, collared shirt, bow, red bow"
+        },
+        {
+          "title": "PROMPT NEGATIVO",
+          "type": "prompt",
+          "enabled": true,
+          "text": "bad quality, worst quality, worst detail, sketch, censor, imperfect eyes"
+        },
+        {
+          "title": "PARÁMETROS DE GENERACIÓN",
+          "type": "parameters",
+          "enabled": true,
+          "items": [
+            {
+              "label": "Sampler",
+              "value": "Euler a"
+            },
+            {
+              "label": "Schedule type",
+              "value": "Automatic"
+            },
+            {
+              "label": "Steps",
+              "value": "30"
+            },
+            {
+              "label": "CFG",
+              "value": "7"
+            },
+            {
+              "label": "Seed",
+              "value": "3424907094"
+            },
+            {
+              "label": "Resolución",
+              "value": "1000 × 1560 px"
+            }
+          ]
+        },
+        {
+          "title": "MODELO Y RECURSOS",
+          "type": "resources",
+          "enabled": true,
+          "items": [
+            {
+              "label": "Checkpoint",
+              "value": "WAI-illustrious-NSFW-SDXL"
+            },
+            {
+              "label": "Model hash",
+              "value": "No indicado"
+            },
+            {
+              "label": "VAE",
+              "value": "sdxl_vae"
+            },
+            {
+              "label": "LoRA 1",
+              "value": "alisa-mikhailovna-kujou-s1-illustriousxl-lora-nochekaiser — 1.0"
+            },
+            {
+              "label": "LoRA 2",
+              "value": "Hands XL - Illustrious v1-1 — 1.0"
+            },
+            {
+              "label": "Embeddings",
+              "value": "No indicado"
+            }
+          ]
+        },
+        {
+          "title": "NOTAS ADICIONALES",
+          "type": "text",
+          "enabled": true,
+          "text": "Extensión ADetailer\n\nADetailer 1 — Rostro\nModelo: face_yolov8s.pt\nConfidence: 0.3\nDilate / Erode: 4\nMask blur: 20\nDenoising strength: 0.3\nInpaint only masked: True\nInpaint padding: 32\n\nADetailer 2 — Persona\nModelo: person_yolov8s-seg.pt\nConfidence: 0.3\nDilate / Erode: 4\nMask blur: 4\nDenoising strength: 0.4\nInpaint only masked: True\nInpaint padding: 32\n\nADetailer version: 26.2.0\n\nConfiguración SADA\nSADA_v4: True\nSADA_preset: SDXL (Balanced)\nSADA_skip: 0.2\nSADA_range: 15-45\nSADA_threshold: 0.02\n\nInformación técnica adicional\nForge version: f2.0.1v1.10.1-previous-669-gdfdcbab6\nDiffusion in Low Bits: Automatic (fp16 LoRA)"
+        }
+      ]
     }
   ]
 }
