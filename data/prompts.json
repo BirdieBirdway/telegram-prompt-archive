@@ -761,6 +761,132 @@
           "text": "Extensión ADetailer\nModelo: face_yolov8n.pt\nConfidence: 0.3\nDilate / Erode: 4\nMask blur: 4\nDenoising strength: 0.4\nInpaint only masked: True\nInpaint padding: 32\nADetailer version: 26.2.0\n\nInformación técnica adicional\nForge version: f2.0.1v1.10.1-previous-669-gdfdcbab6"
         }
       ]
+    },
+    {
+      "id": "008",
+      "collection": "COLLECTION 2026",
+      "title": "Illyasviel IL - 03 Apr, 2026",
+      "description": "Colección de imágenes y prompts utilizando las interfaces Forge Neo y Forge en Windows 11.",
+      "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/29ce5112-3e60-4757-9dff-f2897dfc54c4/original=true/00046-305833998.jpeg",
+      "categories": [
+        "ILLUSTRIOUS XL",
+        "ANIME",
+        "CHARACTER ART"
+      ],
+      "model": "Checkpoint: WAI-illustrious-NSFW-SDXL",
+      "date": "2026-04-03",
+      "author": "H.E.L.L ∣ AI ART",
+      "footer": "PROMPT ARCHIVE",
+      "sections": [
+        {
+          "title": "PROMPT POSITIVO",
+          "type": "prompt",
+          "enabled": true,
+          "text": "5 fingers, 1girl, illyasviel von einzbern, red pleated plaid skirt, black crop tank top, black camisole, navel, white dress shirt open, long sleeves, off shoulder, black baseball cap, white footwear, long hair, red eyes, collarbone, hair between eyes, bangs, white hair, smile, look at viewer, three-quarter view, natural movement, slight perspective, relaxed stance"
+        },
+        {
+          "title": "PROMPT NEGATIVO",
+          "type": "prompt",
+          "enabled": true,
+          "text": "multiple girls, 2girls, 3girls, 4girls, (ugly:1.3), (fused fingers), (too many fingers), (((cropped))), (bad anatomy:1.5), (watermark:1.5), (words), letters, untracked eyes, asymmetric eyes, floating head, (logo:1.5), (bad hands:1.3), (mangled hands:1.2), (missing hands), (missing arms), backward hands, floating jewelry, unattached jewelry, floating head, doubled head, unattached head, doubled head, head in body, (misshapen body:1.1), (badly fitted headwear:1.2), floating arms, (too many arms:1.5), limbs fused with body, (facial blemish:1.5), badly fitted clothes, imperfect eyes, untracked eyes, crossed eyes, hair growing from clothes, partial faces, hair not attached to head"
+        },
+        {
+          "title": "PARÁMETROS DE GENERACIÓN",
+          "type": "parameters",
+          "enabled": true,
+          "items": [
+            {
+              "label": "Sampler",
+              "value": "DPM++ 2M"
+            },
+            {
+              "label": "Schedule type",
+              "value": "Automatic"
+            },
+            {
+              "label": "Steps",
+              "value": "20"
+            },
+            {
+              "label": "CFG",
+              "value": "7"
+            },
+            {
+              "label": "Seed",
+              "value": "305833998"
+            },
+            {
+              "label": "Resolución",
+              "value": "1200 × 1200 px"
+            },
+            {
+              "label": "Denoising strength",
+              "value": "0.4"
+            },
+            {
+              "label": "Hires Module 1",
+              "value": "Use same choices"
+            },
+            {
+              "label": "Hires CFG Scale",
+              "value": "4"
+            },
+            {
+              "label": "Hires Schedule type",
+              "value": "Karras"
+            },
+            {
+              "label": "Hires upscale",
+              "value": "2×"
+            },
+            {
+              "label": "Hires steps",
+              "value": "10"
+            },
+            {
+              "label": "Hires upscaler",
+              "value": "R-ESRGAN 4x+ Anime6B"
+            }
+          ]
+        },
+        {
+          "title": "MODELO Y RECURSOS",
+          "type": "resources",
+          "enabled": true,
+          "items": [
+            {
+              "label": "Checkpoint",
+              "value": "WAI-illustrious-NSFW-SDXL"
+            },
+            {
+              "label": "Model hash",
+              "value": "No indicado"
+            },
+            {
+              "label": "VAE",
+              "value": "sdxl_vae"
+            },
+            {
+              "label": "LoRA 1",
+              "value": "Hands XL - Illustrious v1-1 — 1.2"
+            },
+            {
+              "label": "LoRA 2",
+              "value": "IllyaFate_illustrious_v1 — 1.0"
+            },
+            {
+              "label": "Embeddings",
+              "value": "No indicado"
+            }
+          ]
+        },
+        {
+          "title": "NOTAS ADICIONALES",
+          "type": "text",
+          "enabled": true,
+          "text": "Extensión ADetailer\nModelo: face_yolov8n.pt\nConfidence: 0.3\nDilate / Erode: 4\nMask blur: 4\nDenoising strength: 0.4\nInpaint only masked: True\nInpaint padding: 32\nADetailer version: 26.2.0\n\nConfiguración SADA\nSADA_v4: True\nSADA_preset: SDXL (Balanced)\nSADA_skip: 0.2\nSADA_range: 15-45\nSADA_threshold: 0.02\n\nInformación técnica adicional\nForge version: f2.0.1v1.10.1-previous-669-gdfdcbab6\nDiffusion in Low Bits: Automatic (fp16 LoRA)"
+        }
+      ]
     }
   ]
 }
