@@ -439,6 +439,104 @@
           "text": "Información técnica adicional\nForge version: f2.0.1v1.10.1-previous-669-gdfdcbab6\n\nNota sobre los metadatos TI\nEl campo TI recibido repite Stable_Yogis_Anatomy_Positives_V1 dos veces. El prompt negativo, por su parte, incluye Stable_Yogis_Anatomy_Negatives_V1-neg. Se han conservado ambos datos tal como fueron proporcionados, sin asumir que el campo TI sea correcto."
         }
       ]
+    },
+    {
+      "id": "005",
+      "collection": "COLLECTION 2026",
+      "title": "Takagi Pony - 21 Mar, 2026",
+      "description": "Colección de imágenes y prompts utilizando las interfaces Forge Neo y Forge en Windows 11.",
+      "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/42583867-36b5-416c-9983-d3caeb9f41f8/original=true/00331-1391093098.jpeg",
+      "categories": [
+        "ILLUSTRIOUS XL",
+        "ANIME",
+        "CHARACTER ART"
+      ],
+      "model": "Checkpoint: WAI-illustrious-NSFW-SDXL",
+      "date": "2026-03-21",
+      "author": "H.E.L.L ∣ AI ART",
+      "footer": "PROMPT ARCHIVE",
+      "sections": [
+        {
+          "title": "PROMPT POSITIVO",
+          "type": "prompt",
+          "enabled": true,
+          "text": "<lora:takagianime2025atusbf:1>\nStable_Yogis_Anatomy_Positives_V1, (correct anatomy:1), (Enchanting Eyes:0.75), detailed, feet style, focus on feet, masterpiece, best quality, absurdres, ,takagi-san, karakai jouzu no takagi-san, school uniform, brown hair, brown eyes, skirt, blue skirt, serafuku, red neckerchief, short sleeves, blue sailor collar, long hair, anime_screencap, 1girl, barefoot, full body subject focus"
+        },
+        {
+          "title": "PROMPT NEGATIVO",
+          "type": "prompt",
+          "enabled": true,
+          "text": "Stable_Yogis_Anatomy_Negatives_V1-neg, low quality, worst quality"
+        },
+        {
+          "title": "PARÁMETROS DE GENERACIÓN",
+          "type": "parameters",
+          "enabled": true,
+          "items": [
+            {
+              "label": "Sampler",
+              "value": "Euler a"
+            },
+            {
+              "label": "Schedule type",
+              "value": "Karras"
+            },
+            {
+              "label": "Steps",
+              "value": "30"
+            },
+            {
+              "label": "CFG",
+              "value": "5"
+            },
+            {
+              "label": "Seed",
+              "value": "1391093098"
+            },
+            {
+              "label": "Resolución",
+              "value": "720 × 1280 px"
+            }
+          ]
+        },
+        {
+          "title": "MODELO Y RECURSOS",
+          "type": "resources",
+          "enabled": true,
+          "items": [
+            {
+              "label": "Checkpoint",
+              "value": "WAI-illustrious-NSFW-SDXL"
+            },
+            {
+              "label": "Model hash",
+              "value": "a5f58eb1c3"
+            },
+            {
+              "label": "VAE",
+              "value": "No indicado"
+            },
+            {
+              "label": "LoRA 1",
+              "value": "takagianime2025atusbf — 1.0"
+            },
+            {
+              "label": "Textual Inversion (TI, metadatos)",
+              "value": "Stable_Yogis_Anatomy_Positives_V1, Stable_Yogis_Anatomy_Positives_V1"
+            },
+            {
+              "label": "Textual Inversion (prompt negativo)",
+              "value": "Stable_Yogis_Anatomy_Negatives_V1-neg"
+            }
+          ]
+        },
+        {
+          "title": "NOTAS ADICIONALES",
+          "type": "text",
+          "enabled": true,
+          "text": "Información técnica adicional\nForge version: f2.0.1v1.10.1-previous-669-gdfdcbab6\n\nNota sobre los metadatos TI\nEl campo TI recibido repite Stable_Yogis_Anatomy_Positives_V1 dos veces. El prompt negativo incluye Stable_Yogis_Anatomy_Negatives_V1-neg. Se han conservado ambos datos tal como fueron proporcionados."
+        }
+      ]
     }
   ]
 }
