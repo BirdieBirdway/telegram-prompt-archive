@@ -460,7 +460,7 @@
           "title": "PROMPT POSITIVO",
           "type": "prompt",
           "enabled": true,
-          "text": "<lora:takagianime2025atusbf:1>\nStable_Yogis_Anatomy_Positives_V1, (correct anatomy:1), (Enchanting Eyes:0.75), detailed, feet style, focus on feet, masterpiece, best quality, absurdres, ,takagi-san, karakai jouzu no takagi-san, school uniform, brown hair, brown eyes, skirt, blue skirt, serafuku, red neckerchief, short sleeves, blue sailor collar, long hair, anime_screencap, 1girl, barefoot, full body subject focus"
+          "text": "Stable_Yogis_Anatomy_Positives_V1, (correct anatomy:1), (Enchanting Eyes:0.75), detailed, feet style, focus on feet, masterpiece, best quality, absurdres, ,takagi-san, karakai jouzu no takagi-san, school uniform, brown hair, brown eyes, skirt, blue skirt, serafuku, red neckerchief, short sleeves, blue sailor collar, long hair, anime_screencap, 1girl, barefoot, full body subject focus"
         },
         {
           "title": "PROMPT NEGATIVO",
