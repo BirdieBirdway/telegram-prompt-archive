@@ -1095,7 +1095,7 @@
         "ANIME",
         "CHARACTER ART"
       ],
-      "model": "Checkpoint: No indicado",
+      "model": "Model: Krea 2 Turbo int8",
       "date": "2026-12-17",
       "author": "H.E.L.L ∣ AI ART",
       "footer": "PROMPT ARCHIVE",
@@ -1116,7 +1116,44 @@
           "title": "PARÁMETROS DE GENERACIÓN",
           "type": "parameters",
           "enabled": true,
-          "items": []
+          "items": [
+            {
+              "label": "Steps",
+              "value": "12"
+            },
+            {
+              "label": "Sampler",
+              "value": "Euler a"
+            },
+            {
+              "label": "Schedule type",
+              "value": "Simple"
+            },
+            {
+              "label": "CFG scale",
+              "value": "1"
+            },
+            {
+              "label": "Seed",
+              "value": "4241659166"
+            },
+            {
+              "label": "Size",
+              "value": "1530x1530"
+            },
+            {
+              "label": "RNG",
+              "value": "CPU"
+            },
+            {
+              "label": "Diffusion in Low Bits",
+              "value": "Automatic (fp16 LoRA)"
+            },
+            {
+              "label": "Forge Neo version",
+              "value": "neo-2.30"
+            }
+          ]
         },
         {
           "title": "MODELO Y RECURSOS",
@@ -1124,24 +1161,36 @@
           "enabled": true,
           "items": [
             {
-              "label": "Checkpoint",
-              "value": "No indicado"
+              "label": "Model",
+              "value": "Krea 2 Turbo int8"
             },
             {
               "label": "Model hash",
-              "value": "No indicado"
+              "value": "8e4eeda70d"
             },
             {
-              "label": "VAE",
-              "value": "No indicado"
+              "label": "Module 1",
+              "value": "qwenImageVAE"
+            },
+            {
+              "label": "Module 2",
+              "value": "qwen3vl_4b_int8_convrot"
             },
             {
               "label": "LoRA 1",
               "value": "Anime in Real Krea2 — 1.0"
             },
             {
+              "label": "LoRA 1 hash",
+              "value": "acb4f389b62a"
+            },
+            {
               "label": "LoRA 2",
               "value": "Chisato Nishikigi (錦木 千束) - Lycoris Recoil (リコリス・リコイル) — 1.0"
+            },
+            {
+              "label": "LoRA 2 hash",
+              "value": "0ad48ad30d7a"
             },
             {
               "label": "Embeddings",
@@ -1153,7 +1202,7 @@
           "title": "NOTAS ADICIONALES",
           "type": "text",
           "enabled": true,
-          "text": "Los nombres de los dos LoRA fueron sustituidos por los nombres indicados para esta ficha.\\n\\nNo se proporcionaron prompt negativo ni metadatos de generación adicionales."
+          "text": "Los nombres de los dos LoRA fueron sustituidos por los nombres indicados para esta ficha.\\n\\nNo se proporcionó prompt negativo. Los metadatos técnicos de generación fueron añadidos posteriormente."
         }
       ]
     }
