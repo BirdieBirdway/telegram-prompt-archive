@@ -1083,6 +1083,79 @@
           "text": "Extensión ADetailer\nModelo: face_yolov8n.pt\nConfidence: 0.3\nDilate / Erode: 4\nMask blur: 4\nDenoising strength: 0.4\nInpaint only masked: True\nInpaint padding: 32\nADetailer version: 26.2.0\n\nConfiguración SADA\nSADA_v4: True\nSADA_preset: SDXL (Balanced)\nSADA_skip: 0.2\nSADA_range: 15-45\nSADA_threshold: 0.02\n\nInformación técnica adicional\nForge version: f2.0.1v1.10.1-previous-669-gdfdcbab6\nDiffusion in Low Bits: Automatic (fp16 LoRA)"
         }
       ]
+    },
+    {
+      "id": "011",
+      "collection": "COLLECTION 2026",
+      "title": "Chisato Nishikigi Krea2 - 17 Dec, 2026",
+      "description": "Colección de imágenes y prompts utilizando las interfaces Forge Neo y Forge en Windows 11.",
+      "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/606ec81d-2503-42ee-8156-079067d47496/original=true/00000-4241659166.jpeg",
+      "categories": [
+        "KREA 2",
+        "ANIME",
+        "CHARACTER ART"
+      ],
+      "model": "Checkpoint: No indicado",
+      "date": "2026-12-17",
+      "author": "H.E.L.L ∣ AI ART",
+      "footer": "PROMPT ARCHIVE",
+      "sections": [
+        {
+          "title": "PROMPT POSITIVO",
+          "type": "prompt",
+          "enabled": true,
+          "text": "Kani2reR, Ani2rel, anime screencap, candid medium close-up portrait photograph of a chisato nishikigi, short hair, bangs, blonde hair, red eyes, bob cut, mature female, breasts, standing outdoors at night during a cold winter evening, looking toward the camera with a gentle, natural expression. She is wearing a festive Santa hat made of rich deep red velvet with a thick, fluffy white plush faux-fur trim and pom-pom, a chunky knitted crimson red scarf wrapped cozy around her neck, and a tailored heavy black wool winter coat. Faint condensation from her breath is subtly visible in the crisp cold air, with a natural rosy tint on her cheeks and nose from the chill. In the softly blurred background stands a massive, towering outdoor Christmas tree decorated with shiny ornaments, tinsel, and glowing warm golden fairy lights, creating rich circular bokeh. Natural night street lighting mixes with the warm golden glow of the Christmas tree illuminating her face and the fine textures of the velvet, plush fur, and wool fabric. Captured on a 50mm lens flare at f/1.8, shallow depth of field, authentic film grain, natural skin texture, realistic photography,"
+        },
+        {
+          "title": "PROMPT NEGATIVO",
+          "type": "prompt",
+          "enabled": true,
+          "text": "No indicado"
+        },
+        {
+          "title": "PARÁMETROS DE GENERACIÓN",
+          "type": "parameters",
+          "enabled": true,
+          "items": []
+        },
+        {
+          "title": "MODELO Y RECURSOS",
+          "type": "resources",
+          "enabled": true,
+          "items": [
+            {
+              "label": "Checkpoint",
+              "value": "No indicado"
+            },
+            {
+              "label": "Model hash",
+              "value": "No indicado"
+            },
+            {
+              "label": "VAE",
+              "value": "No indicado"
+            },
+            {
+              "label": "LoRA 1",
+              "value": "Anime in Real Krea2 — 1.0"
+            },
+            {
+              "label": "LoRA 2",
+              "value": "Chisato Nishikigi (錦木 千束) - Lycoris Recoil (リコリス・リコイル) — 1.0"
+            },
+            {
+              "label": "Embeddings",
+              "value": "No indicado"
+            }
+          ]
+        },
+        {
+          "title": "NOTAS ADICIONALES",
+          "type": "text",
+          "enabled": true,
+          "text": "Los nombres de los dos LoRA fueron sustituidos por los nombres indicados para esta ficha.\\n\\nNo se proporcionaron prompt negativo ni metadatos de generación adicionales."
+        }
+      ]
     }
   ]
 }
