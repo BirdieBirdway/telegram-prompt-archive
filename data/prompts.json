@@ -1205,6 +1205,128 @@
           "text": "Los nombres de los dos LoRA fueron sustituidos por los nombres indicados para esta ficha.\\n\\nNo se proporcionó prompt negativo. Los metadatos técnicos de generación fueron añadidos posteriormente."
         }
       ]
+    },
+    {
+      "id": "012",
+      "collection": "COLLECTION 2026",
+      "title": "Chisato Nishikigi Krea2 - 18 Dec, 2026",
+      "description": "Colección de imágenes y prompts utilizando las interfaces Forge Neo y Forge en Windows 11.",
+      "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/e9559b09-a314-4ef6-9f90-d77cbfe6851e/original=true/00001-370062273.jpeg",
+      "categories": [
+        "KREA 2",
+        "ANIME",
+        "CHARACTER ART"
+      ],
+      "model": "Model: Krea 2 Turbo int8",
+      "date": "2026-12-18",
+      "author": "H.E.L.L ∣ AI ART",
+      "footer": "PROMPT ARCHIVE",
+      "sections": [
+        {
+          "title": "PROMPT POSITIVO",
+          "type": "prompt",
+          "enabled": true,
+          "text": "Kani2reR, Ani2rel, anime screencap, candid three-quarter angle interior photograph of a chisato nishikigi, short hair, bangs, blonde hair, red eyes, bob cut, mature female, breasts, sitting on tatami mat flooring inside a cozy, warm Japanese-style cafe on a winter evening, with her lower body and legs completely tucked inside and covered beneath the thick quilted blanket of a traditional low wooden kotatsu table. Only her upper torso, arms, and head are visible above the edge of the kotatsu blanket, resting comfortably against the tabletop as she leans slightly forward in a relaxed three-quarter view watching a television set positioned nearby in the frame. On the glowing television screen, a classic scene from the 2000 live-action movie \"How the Grinch Stole Christmas\" is playing, clearly showing Jim Carrey's green furry Grinch in a red Santa suit inside festive Whoville. She is wearing a festive Santa hat made of rich deep red velvet with a thick, fluffy white plush faux-fur trim and pom-pom, and a cozy oversized black knitted sweater featuring a detailed intarsia knit graphic pattern of Snoopy and Woodstock on the front. Warm, inviting ambient lighting from hanging paper lanterns, vintage lamps, and glowing golden Christmas fairy lights fills the wooden interior, which is decorated with subtle holiday garlands, a small decorated Christmas tree, and festive ornaments, while a soft glow from the TV screen illuminates her relaxed, smiling face. Captured on a 35mm lens flare at f/2.0, natural depth of field, cozy warm color palette, authentic film grain, realistic indoor candid photography,"
+        },
+        {
+          "title": "PROMPT NEGATIVO",
+          "type": "prompt",
+          "enabled": true,
+          "text": "No indicado"
+        },
+        {
+          "title": "PARÁMETROS DE GENERACIÓN",
+          "type": "parameters",
+          "enabled": true,
+          "items": [
+            {
+              "label": "Steps",
+              "value": "12"
+            },
+            {
+              "label": "Sampler",
+              "value": "Euler a"
+            },
+            {
+              "label": "Schedule type",
+              "value": "Simple"
+            },
+            {
+              "label": "CFG scale",
+              "value": "1"
+            },
+            {
+              "label": "Seed",
+              "value": "370062273"
+            },
+            {
+              "label": "Size",
+              "value": "1530x1530"
+            },
+            {
+              "label": "RNG",
+              "value": "CPU"
+            },
+            {
+              "label": "Diffusion in Low Bits",
+              "value": "Automatic (fp16 LoRA)"
+            },
+            {
+              "label": "Forge Neo version",
+              "value": "neo-2.30"
+            }
+          ]
+        },
+        {
+          "title": "MODELO Y RECURSOS",
+          "type": "resources",
+          "enabled": true,
+          "items": [
+            {
+              "label": "Model",
+              "value": "Krea 2 Turbo int8"
+            },
+            {
+              "label": "Model hash",
+              "value": "8e4eeda70d"
+            },
+            {
+              "label": "Module 1",
+              "value": "qwenImageVAE"
+            },
+            {
+              "label": "Module 2",
+              "value": "qwen3vl_4b_int8_convrot"
+            },
+            {
+              "label": "LoRA 1",
+              "value": "Anime in Real Krea2 — 1.0"
+            },
+            {
+              "label": "LoRA 1 hash",
+              "value": "acb4f389b62a"
+            },
+            {
+              "label": "LoRA 2",
+              "value": "Chisato Nishikigi (錦木 千束) - Lycoris Recoil (リコリス・リコイル) — 1.0"
+            },
+            {
+              "label": "LoRA 2 hash",
+              "value": "0ad48ad30d7a"
+            },
+            {
+              "label": "Embeddings",
+              "value": "No indicado"
+            }
+          ]
+        },
+        {
+          "title": "NOTAS ADICIONALES",
+          "type": "text",
+          "enabled": true,
+          "text": "Los activadores originales de los dos LoRA fueron retirados del prompt positivo y sus nombres se registran en MODELO Y RECURSOS con los nombres indicados.\\n\\nNo se proporcionó prompt negativo."
+        }
+      ]
     }
   ]
 }
