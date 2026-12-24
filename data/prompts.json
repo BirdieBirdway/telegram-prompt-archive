@@ -1449,6 +1449,128 @@
           "text": "Los activadores originales de los dos LoRA fueron retirados del prompt positivo y sus nombres se registran en MODELO Y RECURSOS con los nombres indicados.\\n\\nNo se proporcionó prompt negativo."
         }
       ]
+    },
+    {
+      "id": "014",
+      "collection": "COLLECTION 2026",
+      "title": "Frieren Krea2 - 21 Dec, 2026",
+      "description": "Colección de imágenes y prompts utilizando las interfaces Forge Neo y Forge en Windows 11.",
+      "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/17b860d1-b5d9-45f5-ae5e-f19638c94fff/original=true/00013-1984061675.jpeg",
+      "categories": [
+        "KREA 2",
+        "ANIME",
+        "CHARACTER ART"
+      ],
+      "model": "Model: Krea 2 Turbo int8",
+      "date": "2026-12-21",
+      "author": "H.E.L.L ∣ AI ART",
+      "footer": "PROMPT ARCHIVE",
+      "sections": [
+        {
+          "title": "PROMPT POSITIVO",
+          "type": "prompt",
+          "enabled": true,
+          "text": "Kani2reR, Ani2rel, Frieren style, close-up portrait of a char_frieren, a petite girl with loose white hair, long pointed ears, green eyes and red drop earrings, standing on a snowy New York City avenue at night during Christmas in the 1980s. She is wearing a formal beige wool trench coat with structured lapels and a thick, chunky white knitted wool scarf wrapped around their neck, with light snowflakes resting on her hair and coat. Behind her, out of focus in a soft bokeh, is a bustling Fifth Avenue winter street scene from the 1980s featuring classic boxy yellow taxi cabs, vintage cars, decorated storefronts with warm incandescent Christmas garlands, glowing streetlamps, and the illuminated Empire State Building rising into the misty night sky. Shot on 35mm analog film from the late 1980s, Kodak Gold 400 aesthetic, authentic film grain, warm tungsten street lighting contrasting with cool winter blue shadows, soft halation around city lights, shallow depth of field, candid street photography style, natural skin texture, and slight smile,"
+        },
+        {
+          "title": "PROMPT NEGATIVO",
+          "type": "prompt",
+          "enabled": true,
+          "text": "No indicado"
+        },
+        {
+          "title": "PARÁMETROS DE GENERACIÓN",
+          "type": "parameters",
+          "enabled": true,
+          "items": [
+            {
+              "label": "Steps",
+              "value": "12"
+            },
+            {
+              "label": "Sampler",
+              "value": "Euler a"
+            },
+            {
+              "label": "Schedule type",
+              "value": "Simple"
+            },
+            {
+              "label": "CFG scale",
+              "value": "1"
+            },
+            {
+              "label": "Seed",
+              "value": "1984061675"
+            },
+            {
+              "label": "Size",
+              "value": "1530x1530"
+            },
+            {
+              "label": "RNG",
+              "value": "CPU"
+            },
+            {
+              "label": "Diffusion in Low Bits",
+              "value": "Automatic (fp16 LoRA)"
+            },
+            {
+              "label": "Forge Neo version",
+              "value": "neo-2.30"
+            }
+          ]
+        },
+        {
+          "title": "MODELO Y RECURSOS",
+          "type": "resources",
+          "enabled": true,
+          "items": [
+            {
+              "label": "Model",
+              "value": "Krea 2 Turbo int8"
+            },
+            {
+              "label": "Model hash",
+              "value": "8e4eeda70d"
+            },
+            {
+              "label": "Module 1",
+              "value": "qwenImageVAE"
+            },
+            {
+              "label": "Module 2",
+              "value": "qwen3vl_4b_uncensored_int8_convrot"
+            },
+            {
+              "label": "LoRA 1",
+              "value": "Frieren Anime Krea2 Style — 1.0"
+            },
+            {
+              "label": "LoRA 1 hash",
+              "value": "c9c73875e5e1"
+            },
+            {
+              "label": "LoRA 2",
+              "value": "Anime in Real Krea2 — 1.0"
+            },
+            {
+              "label": "LoRA 2 hash",
+              "value": "acb4f389b62a"
+            },
+            {
+              "label": "Embeddings",
+              "value": "No indicado"
+            }
+          ]
+        },
+        {
+          "title": "NOTAS ADICIONALES",
+          "type": "text",
+          "enabled": true,
+          "text": "Los activadores originales de los dos LoRA fueron retirados del prompt positivo y sus nombres se registran en MODELO Y RECURSOS con los nombres indicados.\\n\\nNo se proporcionó prompt negativo."
+        }
+      ]
     }
   ]
 }
